@@ -48,3 +48,12 @@ a {
 a:hover {
     text-decoration: underline;
 }
+
+#footer {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: maroon;
+    color: beige;
+    padding: 10px;
+    text-align: center;
+    border-bottom: 3px solid #5c0000;
+}
